@@ -1,0 +1,660 @@
+/* ===== CSS RESET & GLOBAL STYLES ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+    height: 100vh;
+    background: linear-gradient(135deg, #ffeef8 0%, #ffc3e1 50%, #ffb3d9 100%);
+    position: relative;
+}
+
+/* Hide scrollbar for all browsers */
+body::-webkit-scrollbar {
+    display: none;
+}
+
+body {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* ===== FLOATING HEARTS BACKGROUND ANIMATION ===== */
+.hearts-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 100;
+    overflow: hidden;
+}
+
+.heart {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background: #ff6b9d;
+    transform: rotate(45deg);
+    opacity: 0.7;
+    animation: float 8s infinite ease-in-out;
+}
+
+.heart::before,
+.heart::after {
+    content: '';
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background: #ff6b9d;
+    border-radius: 50%;
+}
+
+.heart::before {
+    top: -12.5px;
+    left: 0;
+}
+
+.heart::after {
+    top: 0;
+    left: 12.5px;
+}
+
+/* Different positions and delays for each heart */
+.heart:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+    animation-duration: 6s;
+}
+
+.heart:nth-child(2) {
+    left: 30%;
+    animation-delay: 2s;
+    animation-duration: 8s;
+}
+
+.heart:nth-child(3) {
+    left: 50%;
+    animation-delay: 1s;
+    animation-duration: 7s;
+}
+
+.heart:nth-child(4) {
+    left: 70%;
+    animation-delay: 3s;
+    animation-duration: 9s;
+}
+
+.heart:nth-child(5) {
+    left: 85%;
+    animation-delay: 1.5s;
+    animation-duration: 6.5s;
+}
+
+.heart:nth-child(6) {
+    left: 20%;
+    animation-delay: 4s;
+    animation-duration: 8.5s;
+}
+
+.heart:nth-child(7) {
+    left: 15%;
+    animation-delay: 0.5s;
+    animation-duration: 7.5s;
+}
+
+.heart:nth-child(8) {
+    left: 40%;
+    animation-delay: 2.5s;
+    animation-duration: 6.8s;
+}
+
+.heart:nth-child(9) {
+    left: 60%;
+    animation-delay: 1.8s;
+    animation-duration: 7.2s;
+}
+
+.heart:nth-child(10) {
+    left: 75%;
+    animation-delay: 3.5s;
+    animation-duration: 8.8s;
+}
+
+.heart:nth-child(11) {
+    left: 90%;
+    animation-delay: 0.8s;
+    animation-duration: 6.3s;
+}
+
+.heart:nth-child(12) {
+    left: 25%;
+    animation-delay: 4.5s;
+    animation-duration: 9.2s;
+}
+
+.heart:nth-child(13) {
+    left: 45%;
+    animation-delay: 2.2s;
+    animation-duration: 7.8s;
+}
+
+.heart:nth-child(14) {
+    left: 65%;
+    animation-delay: 3.8s;
+    animation-duration: 8.3s;
+}
+
+.heart:nth-child(15) {
+    left: 80%;
+    animation-delay: 1.2s;
+    animation-duration: 6.9s;
+}
+
+@keyframes float {
+    0% {
+        bottom: -50px;
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.6;
+    }
+
+    90% {
+        opacity: 0.6;
+    }
+
+    100% {
+        bottom: 110vh;
+        opacity: 0;
+    }
+}
+
+/* ===== PROPOSAL SCREEN ===== */
+.proposal-screen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    z-index: 10;
+}
+
+.proposal-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 60px 50px;
+    border-radius: 30px;
+    box-shadow: 0 20px 60px rgba(255, 107, 157, 0.3);
+    text-align: center;
+    max-width: 500px;
+    width: 90%;
+    animation: cardEntry 0.8s ease-out;
+}
+
+@keyframes cardEntry {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Valentine Image on Proposal Screen */
+.valentine-image {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto 25px;
+    animation: bounceIn 1s ease-out;
+}
+
+.cute-image {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(255, 107, 157, 0.3);
+    object-fit: cover;
+}
+
+@keyframes bounceIn {
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.proposal-title {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.5rem;
+    color: #c44569;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.proposal-subtitle {
+    font-size: 1.1rem;
+    color: #e84393;
+    margin-bottom: 30px;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.buttons-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.btn {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.yes-btn {
+    background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
+    color: white;
+    font-size: 1.4rem;
+    padding: 18px 45px;
+    transform: scale(1);
+}
+
+.yes-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 25px rgba(255, 107, 157, 0.4);
+}
+
+.yes-btn:active {
+    transform: scale(1.05);
+}
+
+.no-btn {
+    background: #f8f9fa;
+    color: #6c757d;
+    font-size: 1rem;
+    padding: 12px 30px;
+    transition: all 0.2s ease;
+}
+
+.no-btn.moving {
+    position: absolute;
+}
+
+.no-btn:hover {
+    background: #e9ecef;
+}
+
+/* ===== LOVE MESSAGE SCREEN ===== */
+.love-screen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 20;
+    background: linear-gradient(135deg, #ffeef8 0%, #ffc3e1 50%, #ffb3d9 100%);
+}
+
+.love-screen.hidden {
+    display: none;
+}
+
+.love-content {
+    text-align: center;
+    animation: fadeInPop 1s ease-out;
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    overflow-y: auto;
+    max-height: 100vh;
+}
+
+/* Hide scrollbar for love content */
+.love-content::-webkit-scrollbar {
+    display: none;
+}
+
+.love-content {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+@keyframes fadeInPop {
+    0% {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    60% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Uploaded Image Container */
+.uploaded-image-container {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto 30px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.uploaded-image {
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(255, 107, 157, 0.4);
+    object-fit: cover;
+    border: 5px solid rgba(255, 255, 255, 0.8);
+}
+
+@keyframes heartbeat {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    10%,
+    30% {
+        transform: scale(1.1);
+    }
+
+    20%,
+    40% {
+        transform: scale(1);
+    }
+}
+
+.love-title {
+    font-family: 'Pacifico', cursive;
+    font-size: 3rem;
+    color: #c44569;
+    margin-bottom: 20px;
+    animation: slideInFromTop 1s ease-out 0.3s backwards;
+}
+
+@keyframes slideInFromTop {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.love-message {
+    font-size: 1.3rem;
+    color: #e84393;
+    font-weight: 400;
+    margin-bottom: 20px;
+    animation: slideInFromTop 1s ease-out 0.6s backwards;
+}
+
+/* Romantic Quotes Section */
+.romantic-quotes {
+    margin: 30px 0;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+}
+
+.quote {
+    font-size: 1.1rem;
+    color: #c44569;
+    margin: 15px 0;
+    font-weight: 500;
+    animation: fadeInUp 1s ease-out backwards;
+}
+
+.quote:nth-child(1) {
+    animation-delay: 0.9s;
+}
+
+.quote:nth-child(2) {
+    animation-delay: 1.2s;
+}
+
+.quote:nth-child(3) {
+    animation-delay: 1.5s;
+}
+
+.quote:nth-child(4) {
+    animation-delay: 1.8s;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.sparkles {
+    font-size: 2rem;
+    margin: 20px 0;
+    animation: sparkle 1.5s infinite;
+}
+
+/* Final Message */
+.final-message {
+    margin-top: 30px;
+    padding: 25px;
+    background: linear-gradient(135deg, rgba(255, 107, 157, 0.2), rgba(196, 69, 105, 0.2));
+    border-radius: 20px;
+    animation: fadeInUp 1s ease-out 2.1s backwards;
+}
+
+.final-message p {
+    font-size: 1.2rem;
+    color: #c44569;
+    margin: 10px 0;
+    font-weight: 500;
+}
+
+.signature {
+    font-family: 'Pacifico', cursive;
+    font-size: 1.4rem !important;
+    color: #e84393 !important;
+    margin-top: 15px !important;
+}
+
+@keyframes sparkle {
+
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.7;
+        transform: scale(1.2);
+    }
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+    .proposal-card {
+        padding: 40px 25px;
+        width: 95%;
+    }
+
+    .valentine-image {
+        max-width: 250px;
+    }
+
+    .proposal-title {
+        font-size: 2rem;
+        margin-bottom: 12px;
+    }
+
+    .proposal-subtitle {
+        font-size: 1rem;
+        margin-bottom: 25px;
+    }
+
+    .yes-btn {
+        font-size: 1.2rem;
+        padding: 15px 35px;
+    }
+
+    .no-btn {
+        font-size: 0.9rem;
+        padding: 10px 25px;
+    }
+
+    .love-content {
+        padding: 15px;
+    }
+
+    .uploaded-image-container {
+        max-width: 300px;
+    }
+
+    .love-title {
+        font-size: 2.2rem;
+    }
+
+    .love-message {
+        font-size: 1.1rem;
+    }
+
+    .romantic-quotes {
+        padding: 15px;
+    }
+
+    .quote {
+        font-size: 1rem;
+        margin: 12px 0;
+    }
+
+    .final-message {
+        padding: 20px;
+    }
+
+    .final-message p {
+        font-size: 1.1rem;
+    }
+
+    .signature {
+        font-size: 1.2rem !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .proposal-card {
+        padding: 30px 20px;
+    }
+
+    .valentine-image {
+        max-width: 200px;
+    }
+
+    .proposal-title {
+        font-size: 1.6rem;
+    }
+
+    .proposal-subtitle {
+        font-size: 0.9rem;
+    }
+
+    .yes-btn {
+        font-size: 1.1rem;
+        padding: 12px 30px;
+    }
+
+    .no-btn {
+        font-size: 0.85rem;
+        padding: 8px 20px;
+    }
+
+    .uploaded-image-container {
+        max-width: 250px;
+    }
+
+    .love-title {
+        font-size: 1.8rem;
+    }
+
+    .love-message {
+        font-size: 1rem;
+    }
+
+    .quote {
+        font-size: 0.95rem;
+        margin: 10px 0;
+    }
+
+    .final-message p {
+        font-size: 1rem;
+    }
+
+    .signature {
+        font-size: 1.1rem !important;
+    }
+
+    .heart {
+        width: 18px;
+        height: 18px;
+    }
+
+    .heart::before,
+    .heart::after {
+        width: 18px;
+        height: 18px;
+    }
+
+    .heart::before {
+        top: -9px;
+    }
+
+    .heart::after {
+        left: 9px;
+    }
+}

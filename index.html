@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine? 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Pacifico&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Floating Hearts Background Animation -->
+    <div class="hearts-container">
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+    </div>
+
+    <!-- Background Music -->
+    <audio id="loveAudio" loop>
+        <source src="love-song.mpeg" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Page 1: Proposal Screen -->
+    <div id="proposalScreen" class="proposal-screen">
+        <div class="proposal-card">
+            <!-- Cute Valentine Image -->
+            <div class="valentine-image">
+                <img src="https://i.imgur.com/placeholder-valentine.jpg" alt="Valentine Hearts" id="valentineImg"
+                    class="cute-image">
+            </div>
+            <h1 class="proposal-title">Will you be my Valentine? 💖</h1>
+            <p class="proposal-subtitle">You make my heart skip a beat every single day 💕</p>
+            <div class="buttons-container">
+                <button id="yesBtn" class="btn yes-btn">Yes 💘</button>
+                <button id="noBtn" class="btn no-btn">No 😢</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page 2: Love Message Screen (Hidden Initially) -->
+    <div id="loveScreen" class="love-screen hidden">
+        <div class="love-content">
+            <!-- Your Uploaded Image -->
+            <div class="uploaded-image-container">
+                <img src="couple-image.png" alt="Our Love" id="uploadedImg" class="uploaded-image">
+            </div>
+
+            <h1 class="love-title">I love youuu my love 💕🥰</h1>
+            <p class="love-message">You just made my heart the happiest ❤️</p>
+
+            <!-- Additional Romantic Messages -->
+            <div class="romantic-quotes">
+                <p class="quote">✨ Every moment with you is magical ✨</p>
+                <p class="quote">🌹 You are my forever Valentine 🌹</p>
+                <p class="quote">💑 Together is my favorite place to be 💑</p>
+                <p class="quote">🌟 You light up my world like nobody else 🌟</p>
+            </div>
+
+            <div class="sparkles">✨💖✨</div>
+
+            <!-- Sweet Final Message -->
+            <div class="final-message">
+                <p>Thank you for being mine 💝</p>
+                <p class="signature">Forever yours 💌</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
